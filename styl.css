@@ -1,0 +1,135 @@
+body {
+    background-image: url("Assets/background_black.png");
+    background-repeat: repeat;
+    background-size: 24cm;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 45cm;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+   font-size: 90px;
+}
+@font-face {
+    font-family: "LCD";
+    src: url("Assets/Minecart_LCD.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Metron";
+    src: url("Assets/Metron.ttf") format("truetype");
+}
+
+
+.box-1 {
+    font-family: Metron;
+    color: white;
+    padding-left: 17cm;
+    margin-top: 3cm;
+}
+
+
+.box-2 img {
+    width: 400px;
+    height: auto;
+    border-radius: 23px;
+    margin-top: -9.5cm;
+    margin-right: 21cm;
+}
+
+.box-3 {
+    font-family: Metron;
+    color: white;
+    margin-top: 10cm;
+}
+
+
+
+.metro-menu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 5cm;
+}
+
+/* Šedý pruh */
+.metro-display {
+    width: 900px;
+    height: 55px;
+    background: black;
+    border: 5px solid #222;
+    font-family: LCD;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 15px;
+    color: red !important;
+    text-shadow:
+        0 0 30px #ff0000,
+        0 0 30px #ff0000,
+        0 0 100px #ff3333;
+
+}
+
+/* Texty */
+.metro-display span {
+    display: none;
+}
+
+.metro-menu:has(.A-button:hover) .text-A {
+    display: block;
+}
+
+.metro-menu:has(.B-button:hover) .text-B {
+    display: block;
+}
+
+.metro-menu:has(.C-button:hover) .text-C {
+    display: block;
+}
+
+/* Tlačítka vedle sebe */
+.metro-buttons {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    margin-top: 100px;
+}
+
+/* Vzhled tlačítek */
+.A-button, .B-button, .C-button {
+    background: none;
+    border: none;
+    padding: 20px;
+    cursor: pointer;
+}
+
+.A-button img, .B-button img, .C-button img {
+    width: 200px;
+    height: auto;
+    transition: filter 0.2s ease;
+}
+
+.A-button:hover img,
+.B-button:hover img,
+.C-button:hover img {
+    filter: brightness(70%);
+}

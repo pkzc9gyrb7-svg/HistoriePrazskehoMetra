@@ -1,0 +1,209 @@
+body {
+    background-image: url("Assets/background_black.png");
+    background-repeat: repeat;
+    background-size: 24cm;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 171cm;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 50px;
+}
+
+h2 {
+   font-size: 90px;
+}
+@font-face {
+    font-family: "LCD";
+    src: url("Assets/Minecart_LCD.ttf") format("truetype");
+}
+
+@font-face {
+    font-family: "Metron";
+    src: url("Assets/Metron.ttf") format("truetype");
+}
+
+
+.box-1 {
+    font-family: Metron;
+    color: white;
+    padding-left: 17cm;
+    margin-top: 3cm;
+}
+
+
+.box-2 img {
+    width: 600px;
+    height: auto;
+    margin-right: 21cm;
+    margin-top: -300px;
+    border-radius: 15px;
+}
+
+.box-3 {
+    font-family: Metron;
+    color: white;
+    margin-top: 3cm;
+}
+
+.box-4 img {
+    width: 600px;
+    height: 800px;
+    object-fit: cover;
+    margin-right: 800px;
+    margin-top: 200px;
+    border-radius: 15px;
+}
+
+.shadowbox-1 {
+    margin-top: -800px;
+    margin-left: 800px;
+    width: 600px;
+    height: 800px;
+
+    font-size: 20px;
+    border-radius: 18px;
+    padding: 30px;
+    font-family: Metron;
+
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 2px solid #333;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+
+.box-5 {
+    font-family: Metron;
+    color: white;
+    margin-top: 5cm;
+}
+
+.box-6 img {
+    width: 600px;
+    height: 800px;
+    object-fit: cover;
+    margin-right: 800px;
+    margin-top: 200px;
+    border-radius: 15px;
+}
+
+.shadowbox-2 {
+    margin-top: -800px;
+    margin-left: 800px;
+    width: 600px;
+    height: 800px;
+
+    font-size: 20px;
+    border-radius: 18px;
+    padding: 30px;
+    font-family: Metron;
+
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 2px solid #333;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+.box-7 {
+    font-family: Metron;
+    color: white;
+    margin-top: 5cm;
+}
+
+.box-8 img {
+    width: 600px;
+    height: 800px;
+    object-fit: cover;
+    margin-left: 800px;
+    margin-top: 200px;
+    border-radius: 15px;
+}
+
+.shadowbox-3 {
+    margin-top: -800px;
+    margin-right: 800px;
+    width: 600px;
+    height: 800px;
+
+    font-size: 17px;
+    border-radius: 18px;
+    padding: 30px;
+    font-family: Metron;
+
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 2px solid #333;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+.box-9 {
+    font-family: Metron;
+    color: white;
+    margin-top: 5cm;
+}
+
+.box-10 img {
+    width: 600px;
+    height: 800px;
+    object-fit: cover;
+    margin-right: 800px;
+    margin-top: 200px;
+    border-radius: 15px;
+}
+
+.shadowbox-4 {
+    margin-top: -800px;
+    margin-left: 800px;
+    width: 600px;
+    height: 800px;
+
+    font-size: 18.5px;
+    border-radius: 18px;
+    padding: 30px;
+    font-family: Metron;
+
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 2px solid #333;
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.3);
+    box-sizing: border-box;
+}
+
+
+
+.Home-button     {
+    background: none;
+    border: none;
+    padding: 20px;
+    cursor: pointer;
+    width: 200px;
+    height: auto;
+    transition: filter 0.2s ease;
+}
+
+.Home-button img {
+    width: 200px;
+    height: auto;
+    transition: filter 0.2s ease;
+    margin-top: 300px;
+    border-radius: 25px;
+}
+
+.Home-button:hover img {
+    filter: brightness(70%);
+    filter:opacity(80%);
+
+}
