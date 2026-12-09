@@ -7,6 +7,7 @@ body {
     flex-direction: column;
     align-items: center;
     min-height: 171cm;
+    zoom: 0.8;
 }
 * {
     box-sizing: border-box;
